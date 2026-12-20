@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["REPLACE_TEAM_ID.com.elsewhrr.app"],
+        "components": [
+          { "/": "/pay/*", "comment": "Split-pay links open the app if it's installed" },
+          { "/": "/e/*", "comment": "Shared experience links" },
+          { "/": "/b/*", "comment": "Booking links from notifications" }
+        ]
+      }
+    ]
+  }
+}
